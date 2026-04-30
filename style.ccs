@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: #0a192f;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+.hero {
+    max-width: 600px;
+    margin: auto;
+}
+
+section {
+    padding: 40px;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #0a192f;
+    color: white;
+    border: none;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px;
+    }
+}
